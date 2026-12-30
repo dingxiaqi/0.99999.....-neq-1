@@ -1,0 +1,57 @@
+Dependency HEAD checks passed: 8
+Lean (version 4.12.0, x86_64-w64-windows-gnu, commit dc2533473114, Release)
+Hyper/StopTail.lean 8 theorems
+Hyper/Whole.lean 11 theorems
+Hyper/ClassicalChecks.lean 17 theorems
+Hyper/DecimalWord.lean 5 theorems
+Hyper/Live.lean 14 theorems
+Hyper/Carry.lean 9 theorems
+Hyper/Signed.lean 15 theorems
+Hyper/Layout.lean 5 theorems
+Hyper/Grid.lean 6 theorems
+Hyper/WaitTime.lean 4 theorems
+Hyper/Online.lean 11 theorems
+Hyper/TailArithmetic.lean 23 theorems
+Hyper/StopBridge.lean 13 theorems
+Hyper/SignedHyper.lean 7 theorems
+Hyper/SignedExpr.lean 7 theorems
+Hyper/Unified.lean 14 theorems
+Hyper/Nines.lean 28 theorems
+'DNT.Nines.unit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.unit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.dynamic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.unit_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.next_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.unique_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.suffixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.real_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.late_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.lift_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.hyper_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.hyper_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.hyper_clocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.first_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.hyper_late_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DNT.Nines.title' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hyper.lean 0 theorems
+Checks/ReadoutAudit.lean 7 theorems
+'ReadoutAudit.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadoutAudit.raw_alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadoutAudit.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadoutAudit.late_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadoutAudit.early_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadoutAudit.exception_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReadoutAudit.title_from_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 204 theorem reports checked (197 library + 7 supplementary).
